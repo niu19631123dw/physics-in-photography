@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <title>摄影物理完整解析 · 在线阅读</title>
-<meta name="description" content="《摄影物理完整解析》在线读本：从光子到人眼、从镜头到存储卡，129 页，四编 20 章加附录 A–G。可翻页、可缩放、可按章跳转。">
+<meta name="description" content="《摄影物理完整解析》在线读本：从光子到人眼、从镜头到存储卡，129 页，四编 20 章加附录 A–G。需要一定的物理基础，更像光学仪器说明书而非相机教程。可翻页、可缩放、可按章跳转。">
 <script src="vendor/pdf.min.js"></script>
 <style>
 :root {
@@ -65,6 +65,11 @@ a:hover { text-decoration: underline; }
 }
 .hero .more {
   margin-top: 22px; font-size: 13px; color: var(--muted);
+}
+.hero .gate {
+  max-width: 640px; margin: 30px auto 0; padding-top: 22px;
+  border-top: 1px solid var(--border);
+  color: #9aa5b1; font-size: 14px; line-height: 1.95;
 }
 .btn {
   display: inline-flex; align-items: center; gap: 8px;
@@ -226,6 +231,10 @@ footer p + p { margin-top: 6px; font-size: 12px; }
     <a class="btn btn-primary" href="#reader">📖 开始阅读</a>
     <a class="btn btn-ghost" href="摄影物理完整解析.pdf" download>⬇ 下载 PDF</a>
   </div>
+  <p class="gate">
+    这本书要一点物理底子：认得等式，跟得上波前和傅里叶变换。<br>
+    它更像物理实验室里那份光学仪器说明书，不是相机使用教程——教程的部分在附录 B、C、D，是支线。
+  </p>
   <p class="more">
     所有数字按索尼 a6700 的 3.75 微米像素间距算，五台样机在附录 A 对照。
   </p>
