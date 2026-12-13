@@ -1,0 +1,4 @@
+_*.png
+_*.pdf
+_*.log
+__pycache__/
