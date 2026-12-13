@@ -237,7 +237,8 @@ footer p + p { margin-top: 6px; font-size: 12px; }
 
     <div id="loading">
       <div class="spinner"></div>
-      <span style="color:var(--muted);">正在加载 PDF...</span>
+      <span style="color:var(--muted);">正在加载 PDF...<span id="loadPct"></span></span>
+      <span style="color:var(--muted);font-size:12px;">整本 1.5 MB，网慢的时候要等一会儿</span>
     </div>
 
     <div id="error">
@@ -413,8 +414,10 @@ footer p + p { margin-top: 6px; font-size: 12px; }
 
   task.onProgress = (p) => {
     if (p.total) {
+      const pct = Math.round(p.loaded / p.total * 100);
       $('progress').style.display = 'block';
-      $('bar').style.width = Math.round(p.loaded / p.total * 100) + '%';
+      $('bar').style.width = pct + '%';
+      $('loadPct').textContent = ' ' + pct + '%';
     }
   };
 
